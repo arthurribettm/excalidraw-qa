@@ -25,3 +25,5 @@ The main UI axe scan in `tests/board.spec.ts` reports `button-name` on the live 
 ## Duplicate search
 
 Searched upstream issues for missing Excalidraw button labels and the `main-menu-trigger` selector. I found no exact report for this button. [#10490](https://github.com/excalidraw/excalidraw/issues/10490) is the closest related issue; it covers missing ARIA labels on share and visual-debug controls, not the main menu trigger. No upstream report was filed.
+
+Update 2026-12-03: two open upstream pull requests already fix this button, [#11300](https://github.com/excalidraw/excalidraw/pull/11300) and [#12784](https://github.com/excalidraw/excalidraw/pull/12784), so no new report is needed.
