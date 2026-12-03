@@ -1,0 +1,8 @@
+﻿{
+  "name": "excalidraw-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright QA portfolio for Excalidraw",
+  "scripts": {"test": "playwright test", "test:ui": "playwright test --ui", "report": "playwright show-report"},
+  "devDependencies": {"@axe-core/playwright": "^4.10.2", "@playwright/test": "^1.56.1", "typescript": "^5.9.3"}
+}
